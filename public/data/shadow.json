@@ -1,20 +1,36 @@
 {
   "trades": [
     {
+      "event": "btc-updown-5m-1796123100",
+      "ts": 1796122966433,
+      "side": "YES",
+      "entry": 0.4872,
+      "size": 0.93,
+      "btc_entry": 61305.83,
+      "btc_exit": null,
+      "p_up": null,
+      "edge": 0.0308,
+      "score": 91.3,
+      "source": "shadow_baseline",
+      "reason": "model_not_tradeable: auc < 0.54",
+      "outcome": null,
+      "pnl": 0.0
+    },
+    {
       "event": "btc-updown-5m-1796077800",
       "ts": 1796077530030,
       "side": "NO",
       "entry": 0.5075,
       "size": 0.93,
       "btc_entry": 58860.93,
-      "btc_exit": null,
+      "btc_exit": 61304.87,
       "p_up": null,
       "edge": 0.08,
       "score": 95.0,
       "source": "shadow_baseline",
       "reason": "model_not_tradeable: auc < 0.54",
-      "outcome": null,
-      "pnl": 0.0
+      "outcome": 0,
+      "pnl": -1.03
     },
     {
       "event": "btc-updown-5m-1796029800",
@@ -1583,36 +1599,20 @@
       "reason": "model_not_tradeable: auc < 0.54",
       "outcome": 1,
       "pnl": 0.8
-    },
-    {
-      "event": "btc-updown-5m-1787735100",
-      "ts": 1787734839456,
-      "side": "YES",
-      "entry": 0.5075,
-      "size": 0.93,
-      "btc_entry": 78708.93,
-      "btc_exit": 78431.51,
-      "p_up": null,
-      "edge": 0.0662,
-      "score": 95.0,
-      "source": "shadow_baseline",
-      "reason": "model_not_tradeable: auc < 0.54",
-      "outcome": 0,
-      "pnl": -1.03
     }
   ],
   "metrics": {
-    "total_trades": 768,
+    "total_trades": 769,
     "open_positions": 1,
-    "win_rate": 0.491,
-    "total_pnl": -91.72,
-    "roi_pct": -9.17,
-    "avg_pnl": -0.119,
-    "avg_edge": 0.0345,
+    "win_rate": 0.49,
+    "total_pnl": -92.75,
+    "roi_pct": -9.28,
+    "avg_pnl": -0.121,
+    "avg_edge": 0.0346,
     "avg_score": 88.3,
     "profit_factor": 0.77,
     "max_drawdown_pct": 9.88,
-    "capital": 908.28
+    "capital": 907.25
   },
   "readiness": {
     "status": "blocked",
@@ -1623,19 +1623,19 @@
       {
         "name": "sample",
         "ok": true,
-        "actual": 768,
+        "actual": 769,
         "target": 200
       },
       {
         "name": "win_rate",
         "ok": false,
-        "actual": 0.491,
+        "actual": 0.49,
         "target": 0.56
       },
       {
         "name": "roi",
         "ok": false,
-        "actual": -9.17,
+        "actual": -9.28,
         "target": 3.0
       },
       {
