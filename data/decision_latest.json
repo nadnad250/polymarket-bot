@@ -1,12 +1,12 @@
 {
   "mode": "paper_demo",
-  "event_slug": "btc-updown-5m-1796425800",
-  "question": "Bitcoin Up or Down - December 4, 6:10PM-6:15PM ET",
-  "seconds_to_close": 472.476235,
-  "btc_price": 44021.884999999995,
+  "event_slug": "btc-updown-5m-1796444400",
+  "question": "Bitcoin Up or Down - December 4, 11:20PM-11:25PM ET",
+  "seconds_to_close": 598.226161,
+  "btc_price": 44649.125,
   "polymarket": {
-    "yes": 0.53,
-    "no": 0.46,
+    "yes": 0.48,
+    "no": 0.51,
     "volume_24h": 0.0
   },
   "model": {
@@ -14,18 +14,18 @@
     "tradeable": false,
     "block_reason": "auc < 0.54",
     "metrics": {
-      "n_train": 22807,
-      "n_test": 5696,
-      "accuracy": 0.5244030898876404,
-      "auc": 0.5297631795526211,
-      "auc_raw": 0.5297631795526211,
+      "n_train": 22828,
+      "n_test": 5701,
+      "accuracy": 0.5023680056130504,
+      "auc": 0.4961977792367225,
+      "auc_raw": 0.4961977792367225,
       "flip": false,
-      "brier": 0.2498937649582177,
-      "logloss": 0.693006564327566,
-      "base_rate": 0.47713421318016397,
-      "brier_lgbm": 0.25104806046038425,
-      "brier_xgb": 0.25157916989971707,
-      "brier_lstm": 0.33484819320523884,
+      "brier": 0.25098470560444525,
+      "logloss": 0.6951372483031011,
+      "base_rate": 0.47682670404766075,
+      "brier_lgbm": 0.25098470560444525,
+      "brier_xgb": 0.2515557829790646,
+      "brier_lstm": 0.35785517451458765,
       "tradeable": false,
       "trade_block_reason": "auc < 0.54"
     }
@@ -48,22 +48,24 @@
     "should_open": false
   },
   "shadow": {
-    "action": "open",
+    "action": "skip",
     "source": "shadow_baseline",
-    "side": "YES",
-    "price": 0.53,
+    "side": null,
+    "price": null,
     "edge": 0.08,
     "p_up": null,
-    "confidence": 0.25,
-    "required_edge": 0.005,
-    "quality_score": 93.93,
+    "confidence": null,
+    "required_edge": null,
+    "quality_score": 0.0,
     "size_pct": 0.0,
-    "reasons": [],
+    "reasons": [
+      "baseline not aligned mom=+0.00208 imb=-0.960"
+    ],
     "details": {
-      "momentum": 0.0022605193020755233,
-      "imbalance": 0.22450458824743566
+      "momentum": 0.0020824192044678973,
+      "imbalance": -0.9595102014532492
     },
-    "should_open": true
+    "should_open": false
   },
   "thresholds": {
     "min_trade_edge": 0.08,
@@ -72,5 +74,5 @@
     "shadow_min_edge": 0.005,
     "shadow_min_confidence": 0.005
   },
-  "updated_at": "2026-12-04T23:07:07.540774+00:00"
+  "updated_at": "2026-12-05T04:15:01.791421+00:00"
 }
