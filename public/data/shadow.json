@@ -7,14 +7,14 @@
       "entry": 0.5075,
       "size": 0.93,
       "btc_entry": 43638.04,
-      "btc_exit": null,
+      "btc_exit": 44763.12,
       "p_up": null,
       "edge": 0.0734,
       "score": 95.0,
       "source": "shadow_baseline",
       "reason": "model_not_tradeable: auc < 0.54",
-      "outcome": null,
-      "pnl": 0.0
+      "outcome": 0,
+      "pnl": -1.03
     },
     {
       "event": "btc-updown-5m-1796505900",
@@ -1602,17 +1602,17 @@
     }
   ],
   "metrics": {
-    "total_trades": 774,
-    "open_positions": 1,
+    "total_trades": 775,
+    "open_positions": 0,
     "win_rate": 0.492,
-    "total_pnl": -90.49,
-    "roi_pct": -9.05,
-    "avg_pnl": -0.117,
+    "total_pnl": -91.52,
+    "roi_pct": -9.15,
+    "avg_pnl": -0.118,
     "avg_edge": 0.0346,
     "avg_score": 88.3,
-    "profit_factor": 0.78,
+    "profit_factor": 0.77,
     "max_drawdown_pct": 9.88,
-    "capital": 909.51
+    "capital": 908.48
   },
   "readiness": {
     "status": "blocked",
@@ -1623,7 +1623,7 @@
       {
         "name": "sample",
         "ok": true,
-        "actual": 774,
+        "actual": 775,
         "target": 200
       },
       {
@@ -1635,7 +1635,7 @@
       {
         "name": "roi",
         "ok": false,
-        "actual": -9.05,
+        "actual": -9.15,
         "target": 3.0
       },
       {
