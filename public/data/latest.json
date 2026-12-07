@@ -1,11 +1,11 @@
 {
-  "ts": 1796634635253,
-  "btc_price": 48601.575,
-  "poly_yes": 0.62,
-  "poly_no": 0.35,
-  "poly_market": "btc-updown-5m-1796634600",
-  "poly_question": "Bitcoin Up or Down - December 7, 4:10AM-4:15AM ET",
-  "ob_imb": -0.9779177333340089,
-  "spread_bps": 0.41,
-  "updated_at": "2026-12-07T09:10:35.830884+00:00"
+  "ts": 1796683835567,
+  "btc_price": 47871.744999999995,
+  "poly_yes": 0.47,
+  "poly_no": 0.52,
+  "poly_market": "btc-updown-5m-1796683800",
+  "poly_question": "Bitcoin Up or Down - December 7, 5:50PM-5:55PM ET",
+  "ob_imb": -0.8880685724610878,
+  "spread_bps": 0.02,
+  "updated_at": "2026-12-07T22:50:35.855692+00:00"
 }
