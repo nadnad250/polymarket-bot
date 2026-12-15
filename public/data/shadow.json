@@ -1,6 +1,22 @@
 {
   "trades": [
     {
+      "event": "btc-updown-5m-1797340500",
+      "ts": 1797340368227,
+      "side": "YES",
+      "entry": 0.4973,
+      "size": 0.93,
+      "btc_entry": 45819.62,
+      "btc_exit": null,
+      "p_up": null,
+      "edge": 0.028,
+      "score": 94.2,
+      "source": "shadow_baseline",
+      "reason": "model_not_tradeable: auc < 0.54",
+      "outcome": null,
+      "pnl": 0.0
+    },
+    {
       "event": "btc-updown-5m-1797213600",
       "ts": 1797213450922,
       "side": "NO",
@@ -1583,27 +1599,11 @@
       "reason": "model_not_tradeable: auc < 0.54",
       "outcome": 1,
       "pnl": 0.77
-    },
-    {
-      "event": "btc-updown-5m-1788371700",
-      "ts": 1788371438057,
-      "side": "YES",
-      "entry": 0.477,
-      "size": 0.93,
-      "btc_entry": 77353.79,
-      "btc_exit": 77361.21,
-      "p_up": null,
-      "edge": 0.0278,
-      "score": 89.0,
-      "source": "shadow_baseline",
-      "reason": "model_not_tradeable: auc < 0.54",
-      "outcome": 1,
-      "pnl": 0.92
     }
   ],
   "metrics": {
     "total_trades": 781,
-    "open_positions": 0,
+    "open_positions": 1,
     "win_rate": 0.492,
     "total_pnl": -92.04,
     "roi_pct": -9.2,
