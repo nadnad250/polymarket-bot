@@ -1,31 +1,31 @@
 {
   "mode": "paper_demo",
-  "event_slug": "btc-updown-5m-1797442500",
-  "question": "Bitcoin Up or Down - December 16, 12:35PM-12:40PM ET",
-  "seconds_to_close": 524.910311,
-  "btc_price": 42850.705,
+  "event_slug": "btc-updown-5m-1797464100",
+  "question": "Bitcoin Up or Down - December 16, 6:35PM-6:40PM ET",
+  "seconds_to_close": 510.992032,
+  "btc_price": 43909.975000000006,
   "polymarket": {
     "yes": 0.49,
     "no": 0.5,
-    "volume_24h": 1.960785
+    "volume_24h": 65.568629
   },
   "model": {
     "loaded": true,
     "tradeable": false,
     "block_reason": "auc < 0.54",
     "metrics": {
-      "n_train": 22969,
-      "n_test": 5737,
-      "accuracy": 0.502527453372843,
-      "auc": 0.4827304823294368,
-      "auc_raw": 0.4827304823294368,
+      "n_train": 22980,
+      "n_test": 5739,
+      "accuracy": 0.5180345007841087,
+      "auc": 0.5331915879084081,
+      "auc_raw": 0.5331915879084081,
       "flip": false,
-      "brier": 0.25076023812682485,
-      "logloss": 0.6946739311444375,
-      "base_rate": 0.4775567068657756,
-      "brier_lgbm": 0.2507873646266207,
-      "brier_xgb": 0.25097352487089813,
-      "brier_lstm": 0.3583120572554103,
+      "brier": 0.24919294421495394,
+      "logloss": 0.6915382261503269,
+      "base_rate": 0.4775021758050479,
+      "brier_lgbm": 0.2504307593327786,
+      "brier_xgb": 0.250746532142848,
+      "brier_lstm": 0.32864182838463624,
       "tradeable": false,
       "trade_block_reason": "auc < 0.54"
     }
@@ -52,7 +52,7 @@
     "source": "shadow_baseline",
     "side": null,
     "price": null,
-    "edge": 0.02992700115846257,
+    "edge": 0.029963590517831172,
     "p_up": null,
     "confidence": null,
     "required_edge": null,
@@ -62,8 +62,8 @@
       "baseline not aligned mom=+0.00011 imb=-0.997"
     ],
     "details": {
-      "momentum": 0.00011096054769758117,
-      "imbalance": -0.9973510604828566
+      "momentum": 0.00011212846381059115,
+      "imbalance": -0.9967123858541828
     },
     "should_open": false
   },
@@ -74,5 +74,5 @@
     "shadow_min_edge": 0.005,
     "shadow_min_confidence": 0.005
   },
-  "updated_at": "2026-12-16T17:31:15.103104+00:00"
+  "updated_at": "2026-12-16T23:31:29.025808+00:00"
 }
