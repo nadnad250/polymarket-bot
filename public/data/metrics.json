@@ -1,26 +1,26 @@
 {
-  "trained_at": "2026-12-19T16:29:33.335258+00:00",
+  "trained_at": "2026-12-19T20:51:33.552496+00:00",
   "metrics": {
-    "n_train": 23100,
-    "n_test": 5769,
-    "accuracy": 0.5032067949384642,
-    "auc": 0.48751814141476335,
-    "auc_raw": 0.48751814141476335,
+    "n_train": 23107,
+    "n_test": 5771,
+    "accuracy": 0.5077109686362848,
+    "auc": 0.48141393424889883,
+    "auc_raw": 0.48141393424889883,
     "flip": false,
-    "brier": 0.2505648674623242,
-    "logloss": 0.6942817830634198,
-    "base_rate": 0.4766666666666667,
-    "brier_lgbm": 0.25124984636522907,
-    "brier_xgb": 0.25057836995969784,
-    "brier_lstm": 0.3325700513205562,
+    "brier": 0.2505098514319526,
+    "logloss": 0.6941670346037296,
+    "base_rate": 0.47673865062535165,
+    "brier_lgbm": 0.25209650842638975,
+    "brier_xgb": 0.2505098514319526,
+    "brier_lstm": 0.3482966878757804,
     "tradeable": false,
     "trade_block_reason": "auc < 0.54"
   },
   "weights": {
-    "lgbm": 0.1,
-    "xgb": 0.9,
+    "lgbm": 0.0,
+    "xgb": 1.0,
     "lstm": 0.0
   },
-  "n_ticks_used": 46355,
-  "n_trainable_labels": 28875
+  "n_ticks_used": 46370,
+  "n_trainable_labels": 28884
 }
