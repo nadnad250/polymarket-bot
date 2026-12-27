@@ -1,13 +1,13 @@
 {
   "mode": "paper_demo",
-  "event_slug": "btc-updown-5m-1798389300",
-  "question": "Bitcoin Up or Down - December 27, 11:35AM-11:40AM ET",
-  "seconds_to_close": 488.904938,
-  "btc_price": 49854.115000000005,
+  "event_slug": "btc-updown-5m-1798405200",
+  "question": "Bitcoin Up or Down - December 27, 4:00PM-4:05PM ET",
+  "seconds_to_close": 479.416834,
+  "btc_price": 49732.735,
   "polymarket": {
-    "yes": 0.51,
-    "no": 0.48,
-    "volume_24h": 12.760785
+    "yes": 0.55,
+    "no": 0.44,
+    "volume_24h": 379.121783
   },
   "model": {
     "loaded": true,
@@ -52,18 +52,18 @@
     "source": "shadow_baseline",
     "side": null,
     "price": null,
-    "edge": 0.01657144136744785,
+    "edge": 0.05142096964820859,
     "p_up": null,
     "confidence": null,
     "required_edge": null,
     "quality_score": 0.0,
     "size_pct": 0.0,
     "reasons": [
-      "baseline not aligned mom=-0.00021 imb=+0.289"
+      "baseline not aligned mom=+0.00059 imb=-0.994"
     ],
     "details": {
-      "momentum": -0.00020778166399018576,
-      "imbalance": 0.28885065951557964
+      "momentum": 0.0005906833455404864,
+      "imbalance": -0.993608763955468
     },
     "should_open": false
   },
@@ -74,5 +74,5 @@
     "shadow_min_edge": 0.005,
     "shadow_min_confidence": 0.005
   },
-  "updated_at": "2026-12-27T16:31:51.112445+00:00"
+  "updated_at": "2026-12-27T20:57:00.598217+00:00"
 }
