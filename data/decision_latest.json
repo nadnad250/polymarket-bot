@@ -1,31 +1,31 @@
 {
   "mode": "paper_demo",
-  "event_slug": "btc-updown-5m-1798761900",
-  "question": "Bitcoin Up or Down - December 31, 7:05PM-7:10PM ET",
-  "seconds_to_close": 562.620382,
-  "btc_price": 49322.155,
+  "event_slug": "btc-updown-5m-1798785300",
+  "question": "Bitcoin Up or Down - January 1, 1:35AM-1:40AM ET",
+  "seconds_to_close": 567.771248,
+  "btc_price": 49302.380000000005,
   "polymarket": {
-    "yes": 0.49,
-    "no": 0.5,
-    "volume_24h": 21.803922
+    "yes": 0.46,
+    "no": 0.53,
+    "volume_24h": 103.905126
   },
   "model": {
     "loaded": true,
     "tradeable": false,
     "block_reason": "auc < 0.54",
     "metrics": {
-      "n_train": 23388,
-      "n_test": 5842,
-      "accuracy": 0.5174597740499829,
-      "auc": 0.5164453266587412,
-      "auc_raw": 0.5164453266587412,
+      "n_train": 23401,
+      "n_test": 5845,
+      "accuracy": 0.5127459366980325,
+      "auc": 0.5000847086619971,
+      "auc_raw": 0.5000847086619971,
       "flip": false,
-      "brier": 0.24946692481152585,
-      "logloss": 0.6920862870461577,
-      "base_rate": 0.4771677783478707,
-      "brier_lgbm": 0.24958243969229607,
-      "brier_xgb": 0.24974095719789022,
-      "brier_lstm": 0.3424436792658383,
+      "brier": 0.25017459763376587,
+      "logloss": 0.6935296583043343,
+      "base_rate": 0.4774582282808427,
+      "brier_lgbm": 0.25033802423554036,
+      "brier_xgb": 0.2503894571573838,
+      "brier_lstm": 0.35791010874320994,
       "tradeable": false,
       "trade_block_reason": "auc < 0.54"
     }
@@ -52,18 +52,18 @@
     "source": "shadow_baseline",
     "side": null,
     "price": null,
-    "edge": 0.013407085879995609,
+    "edge": 0.010665466246535518,
     "p_up": null,
     "confidence": null,
     "required_edge": null,
     "quality_score": 0.0,
     "size_pct": 0.0,
     "reasons": [
-      "baseline not aligned mom=-0.00011 imb=-0.344"
+      "baseline not aligned mom=+0.00006 imb=-0.311"
     ],
     "details": {
-      "momentum": -0.00010677846730141027,
-      "imbalance": -0.34408219405728585
+      "momentum": 6.414942430973885e-05,
+      "imbalance": -0.31114968610389077
     },
     "should_open": false
   },
@@ -74,5 +74,5 @@
     "shadow_min_edge": 0.005,
     "shadow_min_confidence": 0.005
   },
-  "updated_at": "2027-01-01T00:00:37.395852+00:00"
+  "updated_at": "2027-01-01T06:30:32.244136+00:00"
 }
