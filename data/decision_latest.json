@@ -1,13 +1,13 @@
 {
   "mode": "paper_demo",
-  "event_slug": "btc-updown-5m-1798856100",
-  "question": "Bitcoin Up or Down - January 1, 9:15PM-9:20PM ET",
-  "seconds_to_close": 301.715572,
-  "btc_price": 47184.665,
+  "event_slug": "btc-updown-5m-1798881300",
+  "question": "Bitcoin Up or Down - January 2, 4:15AM-4:20AM ET",
+  "seconds_to_close": 333.960104,
+  "btc_price": 46963.565,
   "polymarket": {
     "yes": 0.48,
     "no": 0.51,
-    "volume_24h": 214.951808
+    "volume_24h": 315.653343
   },
   "model": {
     "loaded": true,
@@ -16,16 +16,16 @@
     "metrics": {
       "n_train": 23423,
       "n_test": 5850,
-      "accuracy": 0.5152136752136752,
-      "auc": 0.5087888120567043,
-      "auc_raw": 0.5087888120567043,
+      "accuracy": 0.5191452991452992,
+      "auc": 0.5183285006430067,
+      "auc_raw": 0.5183285006430067,
       "flip": false,
-      "brier": 0.24986993508252628,
-      "logloss": 0.6929004757318534,
+      "brier": 0.24980380904366956,
+      "logloss": 0.6927498527085116,
       "base_rate": 0.4771805490330018,
       "brier_lgbm": 0.2503522573463235,
       "brier_xgb": 0.24991608406951354,
-      "brier_lstm": 0.34704279992153636,
+      "brier_lstm": 0.34215451464422875,
       "tradeable": false,
       "trade_block_reason": "auc < 0.54"
     }
@@ -52,18 +52,18 @@
     "source": "shadow_baseline",
     "side": null,
     "price": null,
-    "edge": 0.02324764067019472,
+    "edge": 0.011177085476593096,
     "p_up": null,
     "confidence": null,
     "required_edge": null,
     "quality_score": 0.0,
     "size_pct": 0.0,
     "reasons": [
-      "baseline not aligned mom=+0.00000 imb=-0.930"
+      "baseline not aligned mom=-0.00019 imb=-0.112"
     ],
     "details": {
-      "momentum": 0.0,
-      "imbalance": -0.9299056268077887
+      "momentum": -0.00018623713926132178,
+      "imbalance": -0.11185656839334467
     },
     "should_open": false
   },
@@ -74,5 +74,5 @@
     "shadow_min_edge": 0.005,
     "shadow_min_confidence": 0.005
   },
-  "updated_at": "2027-01-02T02:14:58.298102+00:00"
+  "updated_at": "2027-01-02T09:14:26.049982+00:00"
 }
